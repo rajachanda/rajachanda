@@ -560,51 +560,6 @@ Modern developer portfolio showcasing projects, technical skills, achievements, 
 
 ---
 
-## 🛠️ Tech Arsenal & Skills
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35px"> **What I Work With** <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35px">
-
-</div>
-
-### 🎨 **Frontend Mastery**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,html,css,js,ts,tailwind,bootstrap&perline=10&theme=dark" />
-</p>
-
-### ⚙️ **Backend & Server Technologies**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,django,flask,java,spring,golang,php,laravel&perline=10&theme=dark" />
-</p>
-
-### 📱 **Mobile & Cross-Platform**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,reactnative,android,ios&perline=5&theme=dark" />
-</p>
-
-### 🗄️ **Database & Storage**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql,redis,firebase,supabase,sqlite&perline=7&theme=dark" />
-</p>
-
-### ☁️ **Cloud & DevOps**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,aws,azure,vercel,netlify,heroku&perline=8&theme=dark" />
-</p>
-
-### 🤖 **AI & Machine Learning**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&perline=4&theme=dark" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="24" />
-  <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" height="24" />
-</p>
-
-### 🛠️ **Development Tools & Workflow**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vim,postman,figma,photoshop,linux,windows&perline=9&theme=dark" />
-</p>
-
 ### 📊 **Programming Languages Proficiency**
 <div align="center">
   
