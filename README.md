@@ -55,7 +55,7 @@ const rajachanda = {
 - 🌱 Mastering **MERN Stack, Flutter, Golang & Competitive Programming**
 - 👯 Open to collaborate on **Full Stack & AI/ML Projects**
 - 🤔 Actively seeking **Software Development Internships**
-- 💬 Ask me anything about **Tech, Development, or Life** [here](https://github.com/rajachanda/rajachanda/issues)
+- 💬 Ask me anything about **Tech, Development, or Life** [here](mailto:rajachanda1105@gmail.com)
 - ⚡ Fun fact: **I can code for hours but forget to eat lunch!** 😄
 
 ---
