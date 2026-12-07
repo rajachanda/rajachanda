@@ -537,7 +537,7 @@ Modern developer portfolio showcasing projects, technical skills, achievements, 
 
 `React` `Tailwind CSS` `Framer Motion` `Vercel`
 
-[🌐 Live Website](https://rajaportfoli-2vwe.vercel.app/)
+[🌐 Live Website](https://rajachanda.vercel.app/)
 
 </td>
 
@@ -570,7 +570,7 @@ Modern developer portfolio showcasing projects, technical skills, achievements, 
 | **Java** | ⭐⭐⭐⭐ | 2+ years |
 | **C++** | ⭐⭐⭐⭐ | 2+ years |
 | **Golang** | ⭐⭐⭐ | 1+ year |
-| **Dart/Flutter** | ⭐⭐⭐⭐ | 1+ year |
+| **Dart/Flutter** | ⭐⭐ | 1+ year |
 
 </div>
 ---
@@ -729,7 +729,7 @@ Available For:
 ### 🎯 **Call to Action**
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://rajaportfoli-2vwe.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://rajachanda.vercel.app/)
 [![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1ED2wgGHL3ICVDfeRq3dEpsktRPSQ46O_/view?usp=sharing)
 [![Hire Me](https://img.shields.io/badge/Hire%20Me-00C853?style=for-the-badge&logo=upwork&logoColor=white)](mailto:rajachanda1105@gmail.com)
 
